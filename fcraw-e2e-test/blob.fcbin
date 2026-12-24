@@ -1,0 +1,32 @@
+package app.runtime
+
+object Main {
+    def main(args: Array[String]): Unit = {
+        val chunks = Array(
+            "{\"format\":\"encrypted-file-envelope-v1\",\"version\":1,\"cipher\":\"AES-256-GCM\",\"k",
+            "df\":\"Argon2id\",\"memoryKiB\":65536,\"iterations\":3,\"parallelism\":4,\"salt\":\"tVzN",
+            "o3FbKATsPzk+ByHUcQ==\",\"nonce\":\"vGVKseQg1qH1NfV2\",\"authTag\":\"pYQw0YXwN2n/JuV3",
+            "udhMsw==\",\"ciphertext\":\"U/kyz6HfnOttcMD465kdDkuuHRYO0ElDURCN7rESnL4Z9/Cpuhn0",
+            "Nn0JBCtBScULCmO2NOdmdzPLYoCAByGfHdibCR+8rw1fZBAqYn8p9uxWUfwyc4C67NqResjVnkRf",
+            "juIzxat+BX/HezZreoxXdSYWQz9HJ4Zm49fSOL+h9Pdguo80pHJFlK8gu79MjJsPlernBDS8vIDS",
+            "eJVzI/BxR0630DvZLbfimwAQAfrBSO8h9oMHc5kDR9mKaHMIyfdOHiBcmP3PIi5YcQfQOSG36FsW",
+            "yegYsZi1l/w+h+0hPg1aQOeHFkg6EYyiCUxD77Cl3tny3X70YIkp7/a0TQ0Vp1Yfjv2tQ7F0rOFR",
+            "p6ut65tIT+T2APvrxzTtlB35fRHWQXGpC87nvu1ucpQnyZ9LegSAmsamYnUSmk2Tvc2Wwy/YH7iX",
+            "C3BZ6mSzrwkPZddFEom5hJqQ2x6lh48KgpB4pr87BN/Q6MMbrC4nqAeX8yFZrMvXtSXWjemfXc58",
+            "V5u9BgRXVSd4A2Bg1exiWKDnmhn4we7TpFMoIya0UlXIhr7e0WYvvhSkOg9E7Pw+ozYJWaCURBeT",
+            "5AQWe2s0aC88dt/HWaOSPgKyqWMF7GkeiG2A+suvquSU8gDWQN0WHd2KhHQkDnXFOUeqqMDkNcCA",
+            "3k5IDAUI5lEQEDKcFDzfuQpopDOg3EcyZ6gRgngFvCNOrL+54kabt0F/ji3ZKgZ+bWbg/LE7v7i8",
+            "DIq5XxkS8fWm++HRKmzKcBRfEdvlmZRSPV0/vaTwD2Jq69Ov5VXGNO9pIj2ggxYFeErikt+OgNUe",
+            "XuW/IM+TKJmepCc9GHWK1UQ6IGb8wkO7fQATEP+IZVhg0pnu+w/fOqP4hAaHCfvzL6uP66dkZKnr",
+            "IDFrBPAwoI+0Eiatf6w2Tpi3+UJ0fS6wBua3RBlTmEM58E6lf5PgrG5EdjvzByTWSwN+PgTRXr8z",
+            "VNjiygwXBOUpJZjcOWpPMvrrybUvqGjDLaBI6X9ZjGP8K+sA2dlJCwzqQ8p/R4Ujp2wskGYabWO4",
+            "meg0usUZnQiXO1uc1GuCMC4+MxfCkX1vyO/q4T3tfMt6EZJKSg9hs9rrnrXBmrKCyQ+iNZ5HN43V",
+            "2lHlwLX52GjoBRYE8uo9GxHmDd8UzOpt1bjxZsvIKJvegQxLg4STXl6vBP2ViM77upnrvOxsPFjH",
+            "rn8qSRzeVjjv5QJYfpcISEYvyGP+pG0suXqpe01P3mRi/8xpnzd7YWx1PVyp4dHWQ2z9Y18Lt8Pg",
+            "yrU7Trf2yRLu3/PtAIQezuXPlEHedIJTwT+mJKF/+pojMJtYlC7E8YolCVv/lKf8ut0d6CToC4Sm",
+            "kdozGsRYwMbIbEnTTf0jjVits/4+hHJBS9qJNIfEy36yj30P0l9el7dwcgUxrGKj4vQuykiRuKuN",
+            "SRg5eg1VQR7ip3sE\"}"
+        )
+        println(chunks.mkString(""))
+    }
+}
