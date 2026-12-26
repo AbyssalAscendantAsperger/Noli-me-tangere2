@@ -1,0 +1,46 @@
+package app.runtime
+
+fun main(args: Array<String>) {
+    val chunks = arrayOf(
+        "{\"format\":\"encrypted-file-envelope-v1\",\"version\":1,\"cipher\":\"AES-256-GCM\",\"k",
+        "df\":\"Argon2id\",\"memoryKiB\":65536,\"iterations\":3,\"parallelism\":4,\"salt\":\"XJnd",
+        "+Dt1CCA2gZ7A0zOiNg==\",\"nonce\":\"8jJN1jyouf8uWJXf\",\"authTag\":\"sxsBy2AaG19TYU2p",
+        "jaVw5g==\",\"ciphertext\":\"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",
+        "1+hzctahrAPcWjoz6wsaS+Y=\"}"
+    )
+    println(chunks.joinToString(""))
+}
