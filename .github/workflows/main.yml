@@ -20,5 +20,8 @@ jobs:
 
       - name: Keep Alive
         run: |
-          Write-Host "RDP is ready. Connect via Tailscale IP."
-          Start-Sleep -Seconds 21000
+          $end = (Get-Date).AddMinutes(340)
+          while ((Get-Date) -lt $end) {
+            Write-Host "$(Get-Date -Format o) RDP alive - Tailscale IP: $env:TS_IP"
+            Start-Sleep -Seconds 60
+          }
